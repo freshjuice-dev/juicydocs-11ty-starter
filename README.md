@@ -55,7 +55,7 @@ npm run build
 
 ## Requirements
 
-- Node.js 24+ (see `.nvmrc`)
+- Node.js 24 LTS (24.15.0 or later on the 24.x line; see `.nvmrc`) and npm 10 or later
 
 ## Project Structure
 

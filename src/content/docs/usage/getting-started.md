@@ -13,15 +13,15 @@ This guide walks you through setting up JuicyDocs from scratch.
 
 Before you begin, make sure you have:
 
-- **Node.js** version 20 or higher (we recommend using the latest LTS version)
-- **npm** or another package manager like pnpm or yarn
+- **Node.js** 24 LTS (24.15.0 or later on the 24.x line)
+- **npm** 10 or later
 - **Git** for version control
 
-Check your Node.js version:
+Check your Node.js and npm versions:
 
 ```bash
 node --version
-# Should output v20.x.x or higher
+npm --version
 ```
 
 ## Installation
